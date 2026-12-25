@@ -1,0 +1,40 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_hr_expense
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_portal_notification_hr_expense
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_hr_expense
+msgid "Portal Notification Centre - Expenses"
+msgstr "入口網站通知中心 - 費用"
+
+#. module: woow_portal_notification_hr_expense
+#: model:ir.module.module,summary:base.module_woow_portal_notification_hr_expense
+msgid "Expense notifications open the office assistant page of the expense"
+msgstr "費用通知會開啟辦公室小幫手的費用頁面"
+
+#. module: woow_portal_notification_hr_expense
+#: model:ir.module.module,description:base.module_woow_portal_notification_hr_expense
+msgid ""
+"\n"
+"Notifications about an expense or an expense report (woow_hr_portal_expense)\n"
+"open the employee's expense page, /my/expenses/<id>, from the portal\n"
+"notification centre.  Internal users of the centre see the notifications about their own expenses too.  Installed automatically when both modules are present.\n"
+msgstr ""
+"\n"
+"費用或費用報表（woow_hr_portal_expense）的通知，從入口網站通知中心點開時會開啟\n"
+"員工的費用頁面 /my/expenses/<id>。通知中心的內部使用者也會看到自己費用的通知。\n"
+"兩個模組都存在時自動安裝。\n"

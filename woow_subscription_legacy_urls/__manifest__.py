@@ -2,7 +2,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0).
 {
     'name': "WOOW Subscriptions - Old Portal Addresses",
-    'version': '18.0.1.0.1',
+    'version': '18.0.1.0.2',
     'category': 'Hidden',
     'summary': "Permanent redirects from the retired subscription portal pages to the subscription pages of My account",
     # Kept short and plain on purpose: without it Odoo would render README.md as reStructuredText.

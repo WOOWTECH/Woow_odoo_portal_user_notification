@@ -1,6 +1,6 @@
 {
     "name": "Portal Notification Centre",
-    "version": "18.0.1.2.2",
+    "version": "18.0.1.2.3",
     "category": "Website",
     "summary": "An inbox for portal customers: unread notifications, "
                "Odoo's own cards on /my, and a notification list page",

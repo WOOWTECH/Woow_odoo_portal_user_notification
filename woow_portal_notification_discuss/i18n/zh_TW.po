@@ -32,3 +32,30 @@ msgstr "前往討論區"
 #: model_terms:ir.ui.view,arch_db:woow_portal_notification_discuss.portal_my_home
 msgid "Unread conversations"
 msgstr "則未讀對話"
+
+#. module: woow_portal_notification_discuss
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_discuss
+msgid "Portal Notification Centre - Discussions"
+msgstr "入口網站通知中心 - 討論"
+
+#. module: woow_portal_notification_discuss
+#: model:ir.module.module,summary:base.module_woow_portal_notification_discuss
+msgid ""
+"Unread conversations of woow_odoo_portal_discuss on the portal notification centre"
+msgstr "在入口網站通知中心顯示 woow_odoo_portal_discuss 的未讀對話"
+
+#. module: woow_portal_notification_discuss
+#: model:ir.module.module,description:base.module_woow_portal_notification_discuss
+msgid ""
+"\n"
+"Conversations (direct messages, groups, channels) create no mail notifications,\n"
+"so the notification centre cannot list them.  With woow_odoo_portal_discuss\n"
+"installed, this bridge adds Odoo's alert card \"N unread conversations\" on /my\n"
+"and a notice on /my/notifications, both linking to /my/discussions.  Installed\n"
+"automatically.\n"
+msgstr ""
+"\n"
+"對話（私訊、群組、頻道）不會產生郵件通知，所以通知中心列不出來。\n"
+"安裝 woow_odoo_portal_discuss 後，這個橋接模組會在 /my 加上 Odoo 的提醒卡片\n"
+"「N 則未讀對話」，並在 /my/notifications 加上提示，兩者都連到 /my/discussions。\n"
+"自動安裝。\n"

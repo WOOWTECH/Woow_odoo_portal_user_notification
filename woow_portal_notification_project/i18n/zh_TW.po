@@ -1,0 +1,44 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_project
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_portal_notification_project
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_project
+msgid "Portal Notification Centre - Projects"
+msgstr "入口網站通知中心 - 專案"
+
+#. module: woow_portal_notification_project
+#: model:ir.module.module,summary:base.module_woow_portal_notification_project
+msgid ""
+"Only projects and tasks shared on the portal count for internal users of the centre"
+msgstr "通知中心的內部使用者只計入分享到入口網站的專案與任務"
+
+#. module: woow_portal_notification_project
+#: model:ir.module.module,description:base.module_woow_portal_notification_project
+msgid ""
+"\n"
+"Internal users of the portal notification centre see the notifications about\n"
+"the projects and tasks their portal shows: those of projects shared with\n"
+"portal users (\"Invited portal users and all internal users\"), not of internal\n"
+"projects.  Their portal pages (/my/projects/<id>, /my/tasks/<id>) come from\n"
+"Odoo.  Installed automatically when both modules are present.\n"
+msgstr ""
+"\n"
+"入口網站通知中心的內部使用者，會看到入口網站顯示給他們的專案與任務的通知：\n"
+"也就是分享給入口網站使用者的專案（「受邀的入口網站使用者及所有內部使用者」），\n"
+"不含內部專案。它們的入口網站頁面（/my/projects/<id>、/my/tasks/<id>）由 Odoo 提供。\n"
+"兩個模組都存在時自動安裝。\n"

@@ -1,0 +1,40 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_sh_subscription
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_portal_notification_sh_subscription
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_sh_subscription
+msgid "Portal Notification Centre - Subscriptions"
+msgstr "入口網站通知中心 - 訂閱"
+
+#. module: woow_portal_notification_sh_subscription
+#: model:ir.module.module,summary:base.module_woow_portal_notification_sh_subscription
+msgid ""
+"Subscription notifications open the subscription page of sh_subscription"
+msgstr "訂閱通知會開啟 sh_subscription 的訂閱頁面"
+
+#. module: woow_portal_notification_sh_subscription
+#: model:ir.module.module,description:base.module_woow_portal_notification_sh_subscription
+msgid ""
+"\n"
+"Notifications about a subscription (sh_subscription) open its customer page,\n"
+"/my/sh_subscription/<id>, from the portal notification centre.  Installed\n"
+"automatically when both modules are present.\n"
+msgstr ""
+"\n"
+"訂閱（sh_subscription）的通知，從入口網站通知中心點開時會開啟它的客戶頁面\n"
+"/my/sh_subscription/<id>。兩個模組都存在時自動安裝。\n"

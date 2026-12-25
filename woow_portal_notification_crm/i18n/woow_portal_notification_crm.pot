@@ -1,0 +1,37 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_crm
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: woow_portal_notification_crm
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_crm
+msgid "Portal Notification Centre - Assigned Leads"
+msgstr ""
+
+#. module: woow_portal_notification_crm
+#: model:ir.module.module,summary:base.module_woow_portal_notification_crm
+msgid ""
+"Notifications about assigned leads and opportunities open their portal page"
+msgstr ""
+
+#. module: woow_portal_notification_crm
+#: model:ir.module.module,description:base.module_woow_portal_notification_crm
+msgid ""
+"\n"
+"Notifications about a lead or an opportunity assigned to the customer's company\n"
+"(website_crm_partner_assign) open /my/lead/<id> or /my/opportunity/<id> from the\n"
+"portal notification centre.  Installed automatically when both modules are\n"
+"present.\n"
+msgstr ""

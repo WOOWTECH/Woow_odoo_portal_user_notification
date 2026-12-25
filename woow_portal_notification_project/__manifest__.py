@@ -1,6 +1,6 @@
 {
     "name": "Portal Notification Centre - Projects",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "category": "Website",
     "summary": "Only projects and tasks shared on the portal count for internal users of the centre",
     "description": """

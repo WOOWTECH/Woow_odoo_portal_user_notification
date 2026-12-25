@@ -1,0 +1,43 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_subscription_legacy_urls
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: woow_subscription_legacy_urls
+#: model:ir.module.module,shortdesc:base.module_woow_subscription_legacy_urls
+msgid "WOOW Subscriptions - Old Portal Addresses"
+msgstr ""
+
+#. module: woow_subscription_legacy_urls
+#: model:ir.module.module,summary:base.module_woow_subscription_legacy_urls
+msgid ""
+"Permanent redirects from the retired subscription portal pages to the subscription pages of My account"
+msgstr ""
+
+#. module: woow_subscription_legacy_urls
+#: model:ir.module.module,description:base.module_woow_subscription_legacy_urls
+msgid ""
+"\n"
+"The subscription pages of the portal are retired with the switch to the WOOW\n"
+"subscription engine. Their addresses, still found in e-mails already sent and\n"
+"in bookmarks, answer with a permanent redirect (301) to the subscription pages\n"
+"of My account (/my/subscriptions): the list, or the page of the same\n"
+"subscription. The module renders nothing and reads no data.\n"
+"\n"
+"The previous engine served the same addresses, so the two cannot be installed\n"
+"together: install this module after the previous engine is uninstalled. It is\n"
+"meant to stay six months, then be removed. The module directory holds a\n"
+"README.md with the details.\n"
+msgstr ""

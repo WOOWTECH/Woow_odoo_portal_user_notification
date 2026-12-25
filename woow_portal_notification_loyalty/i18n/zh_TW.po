@@ -1,0 +1,39 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_loyalty
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_portal_notification_loyalty
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_loyalty
+msgid "Portal Notification Centre - Gift Cards and eWallets"
+msgstr "入口網站通知中心 - 禮品卡與電子錢包"
+
+#. module: woow_portal_notification_loyalty
+#: model:ir.module.module,summary:base.module_woow_portal_notification_loyalty
+msgid "Notifications about a gift card or eWallet open its history page"
+msgstr "禮品卡或電子錢包的通知會開啟它的歷史紀錄頁面"
+
+#. module: woow_portal_notification_loyalty
+#: model:ir.module.module,description:base.module_woow_portal_notification_loyalty
+msgid ""
+"\n"
+"Notifications about a loyalty card (gift card, eWallet, loyalty card) open its\n"
+"history page, /my/loyalty_card/<id>/history, from the portal notification\n"
+"centre.  Installed automatically when both modules are present.\n"
+msgstr ""
+"\n"
+"集點卡（禮品卡、電子錢包、集點卡）的通知，從入口網站通知中心點開時會開啟它的\n"
+"歷史紀錄頁面 /my/loyalty_card/<id>/history。兩個模組都存在時自動安裝。\n"
