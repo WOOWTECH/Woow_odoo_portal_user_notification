@@ -24,7 +24,7 @@ msgstr "入口網站通知中心 - 休假"
 #. module: woow_portal_notification_hr_leave
 #: model:ir.module.module,summary:base.module_woow_portal_notification_hr_leave
 msgid "Time off notifications open the office assistant page of the request"
-msgstr "休假通知會開啟辦公室小幫手的申請頁面"
+msgstr "休假通知會開啟辦公助理的申請頁面"
 
 #. module: woow_portal_notification_hr_leave
 #: model:ir.module.module,description:base.module_woow_portal_notification_hr_leave

@@ -1,6 +1,6 @@
 {
     "name": "Portal Notification Centre - Attendances",
-    "version": "18.0.1.0.1",
+    "version": "18.0.1.0.2",
     "category": "Website",
     "summary": "Attendance notifications open the office assistant page of the attendance",
     "description": """
