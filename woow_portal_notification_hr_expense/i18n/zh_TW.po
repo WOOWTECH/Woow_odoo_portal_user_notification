@@ -24,7 +24,7 @@ msgstr "入口網站通知中心 - 費用"
 #. module: woow_portal_notification_hr_expense
 #: model:ir.module.module,summary:base.module_woow_portal_notification_hr_expense
 msgid "Expense notifications open the office assistant page of the expense"
-msgstr "費用通知會開啟辦公室小幫手的費用頁面"
+msgstr "費用通知會開啟辦公助理的費用頁面"
 
 #. module: woow_portal_notification_hr_expense
 #: model:ir.module.module,description:base.module_woow_portal_notification_hr_expense
