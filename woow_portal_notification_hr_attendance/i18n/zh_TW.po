@@ -1,0 +1,41 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_hr_attendance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_portal_notification_hr_attendance
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_hr_attendance
+msgid "Portal Notification Centre - Attendances"
+msgstr "入口網站通知中心 - 出勤"
+
+#. module: woow_portal_notification_hr_attendance
+#: model:ir.module.module,summary:base.module_woow_portal_notification_hr_attendance
+msgid ""
+"Attendance notifications open the office assistant page of the attendance"
+msgstr "出勤通知會開啟辦公室小幫手的出勤頁面"
+
+#. module: woow_portal_notification_hr_attendance
+#: model:ir.module.module,description:base.module_woow_portal_notification_hr_attendance
+msgid ""
+"\n"
+"Notifications about an attendance (woow_hr_portal_attendance) open the\n"
+"employee's attendance page, /my/attendance/<id>, from the portal\n"
+"notification centre.  Internal users of the centre see the notifications about their own attendances too.  Installed automatically when both modules are present.\n"
+msgstr ""
+"\n"
+"出勤（woow_hr_portal_attendance）的通知，從入口網站通知中心點開時會開啟員工的\n"
+"出勤頁面 /my/attendance/<id>。通知中心的內部使用者也會看到自己出勤的通知。\n"
+"兩個模組都存在時自動安裝。\n"

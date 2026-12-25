@@ -1,0 +1,35 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_hr_leave
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: woow_portal_notification_hr_leave
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_hr_leave
+msgid "Portal Notification Centre - Time Off"
+msgstr ""
+
+#. module: woow_portal_notification_hr_leave
+#: model:ir.module.module,summary:base.module_woow_portal_notification_hr_leave
+msgid "Time off notifications open the office assistant page of the request"
+msgstr ""
+
+#. module: woow_portal_notification_hr_leave
+#: model:ir.module.module,description:base.module_woow_portal_notification_hr_leave
+msgid ""
+"\n"
+"Notifications about a time off request (woow_hr_portal_leave) open the\n"
+"employee's request page, /my/leaves/<id>, from the portal notification\n"
+"centre.  Internal users of the centre see the notifications about their own time off requests too.  Installed automatically when both modules are present.\n"
+msgstr ""

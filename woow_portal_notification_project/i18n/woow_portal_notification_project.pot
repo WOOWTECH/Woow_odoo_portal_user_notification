@@ -1,0 +1,38 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_project
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: woow_portal_notification_project
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_project
+msgid "Portal Notification Centre - Projects"
+msgstr ""
+
+#. module: woow_portal_notification_project
+#: model:ir.module.module,summary:base.module_woow_portal_notification_project
+msgid ""
+"Only projects and tasks shared on the portal count for internal users of the centre"
+msgstr ""
+
+#. module: woow_portal_notification_project
+#: model:ir.module.module,description:base.module_woow_portal_notification_project
+msgid ""
+"\n"
+"Internal users of the portal notification centre see the notifications about\n"
+"the projects and tasks their portal shows: those of projects shared with\n"
+"portal users (\"Invited portal users and all internal users\"), not of internal\n"
+"projects.  Their portal pages (/my/projects/<id>, /my/tasks/<id>) come from\n"
+"Odoo.  Installed automatically when both modules are present.\n"
+msgstr ""

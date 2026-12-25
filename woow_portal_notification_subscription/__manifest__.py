@@ -2,7 +2,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0).
 {
     'name': "Portal Notification Centre - WOOW Subscriptions",
-    'version': '18.0.1.0.1',
+    'version': '18.0.1.0.2',
     'category': 'Website',
     'summary': "Notifications about a subscription open its page in My account",
     # Kept short and plain on purpose: without it Odoo would render README.md as reStructuredText.

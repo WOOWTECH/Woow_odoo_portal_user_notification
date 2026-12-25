@@ -1,6 +1,6 @@
 {
     "name": "Portal Notification Centre - Time Off",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "category": "Website",
     "summary": "Time off notifications open the office assistant page of the request",
     "description": """

@@ -31,3 +31,25 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:woow_portal_notification_discuss.portal_my_home
 msgid "Unread conversations"
 msgstr ""
+
+#. module: woow_portal_notification_discuss
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_discuss
+msgid "Portal Notification Centre - Discussions"
+msgstr ""
+
+#. module: woow_portal_notification_discuss
+#: model:ir.module.module,summary:base.module_woow_portal_notification_discuss
+msgid ""
+"Unread conversations of woow_odoo_portal_discuss on the portal notification centre"
+msgstr ""
+
+#. module: woow_portal_notification_discuss
+#: model:ir.module.module,description:base.module_woow_portal_notification_discuss
+msgid ""
+"\n"
+"Conversations (direct messages, groups, channels) create no mail notifications,\n"
+"so the notification centre cannot list them.  With woow_odoo_portal_discuss\n"
+"installed, this bridge adds Odoo's alert card \"N unread conversations\" on /my\n"
+"and a notice on /my/notifications, both linking to /my/discussions.  Installed\n"
+"automatically.\n"
+msgstr ""

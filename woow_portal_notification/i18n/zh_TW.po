@@ -51,7 +51,7 @@ msgstr "日期"
 #. module: woow_portal_notification
 #: model:ir.model,name:woow_portal_notification.model_mail_thread
 msgid "Email Thread"
-msgstr ""
+msgstr "電郵對話串"
 
 #. module: woow_portal_notification
 #. odoo-python
@@ -90,7 +90,7 @@ msgstr "標為未讀"
 #. module: woow_portal_notification
 #: model:ir.model,name:woow_portal_notification.model_mail_notification
 msgid "Message Notifications"
-msgstr ""
+msgstr "訊息通知"
 
 #. module: woow_portal_notification
 #. odoo-python
@@ -170,7 +170,7 @@ msgstr "系統參數 woow_portal_notification.internal_users 設成「group」�
 #. module: woow_portal_notification
 #: model:ir.model,name:woow_portal_notification.model_res_users
 msgid "User"
-msgstr ""
+msgstr "使用者"
 
 #. module: woow_portal_notification
 #. odoo-python
@@ -187,3 +187,80 @@ msgstr "你沒有已讀的通知。"
 #: model_terms:ir.ui.view,arch_db:woow_portal_notification.portal_my_notifications
 msgid "You have no unread notifications."
 msgstr "你沒有未讀的通知。"
+
+#. module: woow_portal_notification
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification
+msgid "Portal Notification Centre"
+msgstr "入口網站通知中心"
+
+#. module: woow_portal_notification
+#: model:ir.module.module,summary:base.module_woow_portal_notification
+msgid ""
+"An inbox for portal customers: unread notifications, Odoo's own cards on /my, and a notification list page"
+msgstr "入口網站客戶的收件匣：未讀通知、/my 上的 Odoo 原生卡片，以及通知清單頁"
+
+#. module: woow_portal_notification
+#: model:ir.module.module,description:base.module_woow_portal_notification
+msgid ""
+"\n"
+"Portal Notification Centre\n"
+"==========================\n"
+"\n"
+"Odoo e-mails portal customers about their documents but gives them no place in\n"
+"the portal to see those notifications.  This module adds one, built only from\n"
+"Odoo's own portal pieces (home cards and counters, search bar, table, pager),\n"
+"so it looks like the rest of the portal and follows the website theme:\n"
+"\n"
+"* portal users' e-mail notifications are kept unread (Odoo creates them read);\n"
+"  opening the document, the notification or \"Mark all as read\" reads them;\n"
+"* /my greets the customer in Odoo's header row and shows, first on the page,\n"
+"  Odoo's alert card \"N Unread notifications\" and a \"Notifications\" card,\n"
+"  counted like the other cards;\n"
+"* /my/notifications lists the notifications like the orders list (filter\n"
+"  all / unread, search, pages); a notification opens its document, or shows\n"
+"  the message when the document has no page of its own;\n"
+"* the user menu gets a \"Notifications\" entry, and the unread count shows next\n"
+"  to the name, on every website page.\n"
+"\n"
+"Portal customers see their notifications of public messages (no internal\n"
+"note) and those Odoo sends them directly.  Internal users (all of them\n"
+"by default) see the part their portal shows them: public messages (no\n"
+"internal note) on the documents of their portal (orders, invoices, portal\n"
+"projects and tasks, ...); their backend Inbox shares the read state.  Bridges (installed automatically) link subscriptions, assigned leads\n"
+"and loyalty cards to their pages, and count unread conversations.\n"
+"\n"
+"Settings (system parameters, \"0\" turns the feature off):\n"
+"\n"
+"* ``woow_portal_notification.portal_unread``: keep portal notifications unread;\n"
+"* ``woow_portal_notification.home_summary``: notification cards on /my;\n"
+"* ``woow_portal_notification.internal_users``: \"1\" all internal users get the\n"
+"  centre (default), \"group\" only the members of the group \"Portal\n"
+"  notification centre for internal users\", \"0\" none (backend Inbox).\n"
+msgstr ""
+"\n"
+"入口網站通知中心\n"
+"==========================\n"
+"\n"
+"Odoo 會就客戶的單據寄電子郵件給入口網站客戶，但入口網站裡沒有地方可以看這些通知。\n"
+"這個模組補上這個地方，而且只用 Odoo 入口網站本身的元件（首頁卡片與計數、搜尋列、\n"
+"表格、分頁）組成，所以外觀和入口網站其他頁面一致，也會跟著網站佈景主題：\n"
+"\n"
+"* 入口網站使用者的電子郵件通知維持未讀（Odoo 建立時就標為已讀）；開啟單據、\n"
+"  開啟通知或按「全部標為已讀」後才算已讀；\n"
+"* /my 在 Odoo 的頁首列向客戶問候，並在頁面最前面顯示 Odoo 的提醒卡片\n"
+"  「N 則未讀通知」與「通知」卡片，計數方式和其他卡片相同；\n"
+"* /my/notifications 像訂單清單一樣列出通知（篩選全部／未讀、搜尋、分頁）；\n"
+"  點通知會開啟它的單據，單據沒有自己的頁面時則顯示訊息內容；\n"
+"* 使用者選單多一個「通知」項目，名字旁邊顯示未讀數，網站每一頁都有。\n"
+"\n"
+"入口網站客戶看到的是公開訊息（不含內部備註）的通知，以及 Odoo 直接寄給他們的通知。\n"
+"內部使用者（預設是全部）看到的是入口網站會顯示給他們的部分：入口網站單據（訂單、\n"
+"發票、入口網站專案與任務等）上的公開訊息（不含內部備註）；已讀狀態和後台收件匣共用。\n"
+"橋接模組（自動安裝）把訂閱、指派的潛在客戶與集點卡連到各自的頁面，並計算未讀對話數。\n"
+"\n"
+"設定（系統參數，設為 \"0\" 表示關閉該功能）：\n"
+"\n"
+"* ``woow_portal_notification.portal_unread``：入口網站通知維持未讀；\n"
+"* ``woow_portal_notification.home_summary``：/my 上的通知卡片；\n"
+"* ``woow_portal_notification.internal_users``：\"1\" 所有內部使用者都有通知中心（預設），\n"
+"  \"group\" 只有「內部使用者的入口網站通知中心」群組的成員，\"0\" 都沒有（使用後台收件匣）。\n"

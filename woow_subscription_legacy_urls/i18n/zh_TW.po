@@ -1,0 +1,51 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_subscription_legacy_urls
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_subscription_legacy_urls
+#: model:ir.module.module,shortdesc:base.module_woow_subscription_legacy_urls
+msgid "WOOW Subscriptions - Old Portal Addresses"
+msgstr "WOOW 訂閱 - 舊入口網站網址"
+
+#. module: woow_subscription_legacy_urls
+#: model:ir.module.module,summary:base.module_woow_subscription_legacy_urls
+msgid ""
+"Permanent redirects from the retired subscription portal pages to the subscription pages of My account"
+msgstr "把已停用的訂閱入口網站頁面永久轉址到「我的帳戶」的訂閱頁面"
+
+#. module: woow_subscription_legacy_urls
+#: model:ir.module.module,description:base.module_woow_subscription_legacy_urls
+msgid ""
+"\n"
+"The subscription pages of the portal are retired with the switch to the WOOW\n"
+"subscription engine. Their addresses, still found in e-mails already sent and\n"
+"in bookmarks, answer with a permanent redirect (301) to the subscription pages\n"
+"of My account (/my/subscriptions): the list, or the page of the same\n"
+"subscription. The module renders nothing and reads no data.\n"
+"\n"
+"The previous engine served the same addresses, so the two cannot be installed\n"
+"together: install this module after the previous engine is uninstalled. It is\n"
+"meant to stay six months, then be removed. The module directory holds a\n"
+"README.md with the details.\n"
+msgstr ""
+"\n"
+"改用 WOOW 訂閱引擎後，入口網站原本的訂閱頁面已停用。這些網址仍留在已寄出的電子郵件\n"
+"和書籤裡，現在會以永久轉址（301）導向「我的帳戶」的訂閱頁面（/my/subscriptions）：\n"
+"清單，或同一筆訂閱的頁面。這個模組不產生任何畫面，也不讀取任何資料。\n"
+"\n"
+"舊引擎使用相同的網址，所以兩者不能同時安裝：請在解除安裝舊引擎之後再安裝這個模組。\n"
+"預計保留六個月後移除。細節見模組目錄裡的 README.md。\n"

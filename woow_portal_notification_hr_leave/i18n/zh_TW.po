@@ -1,0 +1,40 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* woow_portal_notification_hr_leave
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: woow_portal_notification_hr_leave
+#: model:ir.module.module,shortdesc:base.module_woow_portal_notification_hr_leave
+msgid "Portal Notification Centre - Time Off"
+msgstr "入口網站通知中心 - 休假"
+
+#. module: woow_portal_notification_hr_leave
+#: model:ir.module.module,summary:base.module_woow_portal_notification_hr_leave
+msgid "Time off notifications open the office assistant page of the request"
+msgstr "休假通知會開啟辦公室小幫手的申請頁面"
+
+#. module: woow_portal_notification_hr_leave
+#: model:ir.module.module,description:base.module_woow_portal_notification_hr_leave
+msgid ""
+"\n"
+"Notifications about a time off request (woow_hr_portal_leave) open the\n"
+"employee's request page, /my/leaves/<id>, from the portal notification\n"
+"centre.  Internal users of the centre see the notifications about their own time off requests too.  Installed automatically when both modules are present.\n"
+msgstr ""
+"\n"
+"休假申請（woow_hr_portal_leave）的通知，從入口網站通知中心點開時會開啟員工的\n"
+"申請頁面 /my/leaves/<id>。通知中心的內部使用者也會看到自己休假申請的通知。\n"
+"兩個模組都存在時自動安裝。\n"
